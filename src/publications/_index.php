@@ -26,6 +26,9 @@
 			<?php else: ?>
 				<a target="_blank" href="./rapports/<?php echo $pub->file; ?>"><small>Télécharger le rapport</small></a>
 			<?php endif; ?>
+			<?php if(!empty($pub->summary)): ?>
+				<br><a target="_blank" href="./rapports/<?php echo $pub->summary; ?>"><small>Télécharger le sommaire</small></a>
+			<?php endif; ?>
 			
 		</div>
 		<div>
