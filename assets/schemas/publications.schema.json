@@ -18,6 +18,11 @@
         "description": "Nom du fichier PDF de la publication, ou '__SUR_DEMANDE__' si le document n'est pas disponible publiquement.",
         "minLength": 1
       },
+      "summary": {
+        "type": "string",
+        "description": "Nom du fichier PDF du sommaire de la publication (optionnel).",
+        "pattern": "\\.pdf$"
+      },
       "image": {
         "type": "string",
         "description": "Nom du fichier image associé à la publication.",

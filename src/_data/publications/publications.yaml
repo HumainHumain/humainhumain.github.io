@@ -60,6 +60,7 @@
 
 - name: Portrait ethnographique du Village 2SLGBTQ+ de Montréal (2020)
   file: HUMAINHUMAIN_EthnographieduVillage_SDC_6oct2020.pdf
+  summary: sommaire-ethnographie-du-village-hh-1eroct2020-vf.pdf
   image: village.webp
   thumb: village_tbn.webp
   medias:
@@ -72,5 +73,7 @@
       news: TVA Nouvelles
       url: https://www.tvanouvelles.ca/2020/10/25/le-village-gai-veut-se-refaire-une-beaute
     - name: Une étude ethnographique, un village en quête
+      date: octobre 2020
+      news: Village Montréal
       url: https://www.villagemontreal.ca/communaute/etude-ethnographique
-  summary: sommaire-ethnographie-du-village-hh-1eroct2020-vf.pdf
+  
